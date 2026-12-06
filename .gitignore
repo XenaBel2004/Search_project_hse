@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+data/
+*.zip
+*.tsv
+*.parquet
+*.pkl
+*.npy
+catboost_info/
+kaggle.json

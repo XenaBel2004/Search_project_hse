@@ -1,0 +1,5 @@
+method,validation_queries,ndcg_at_10
+BM25F,2909,0.594985
+CatBoost,2909,0.612896
+CatBoost,500,0.595654
+CatBoost + Cross-Encoder,500,0.622094
